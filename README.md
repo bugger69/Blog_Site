@@ -1,21 +1,22 @@
 # Blog Rendering using React
 
 A react front end UI and a node server which renders a blog page. The blog page data is fetched from a node backend created in node.js.
+
 ### Features
 
-    fetches blogs from an node backend and displays all blogs on home page
-    shows blog detail on clicking any blog card
-    dynamically rendering blogs on detail page
-    dynamically creates blogs
-    options to add in a thumbnail(albeit yet to render)
-    dynamic navigation based on logged in user
-    all auth login is implemented on the backend
+- fetches blogs from an node backend and displays all blogs on home page
+- shows blog detail on clicking any blog card
+- dynamically rendering blogs on detail page
+- dynamically creates blogs
+- options to add in a thumbnail(albeit yet to render)
+- dynamic navigation based on logged in user
+- all auth login is implemented on the backend
 
 ### Drawbacks
 
-    needs a global state management
-    blog rendering along with other UI features is very basic
-    auto logout is very buggy
+- needs a global state management
+- blog rendering along with other UI features is very basic
+- auto logout is very buggy
 
 ## Downloading and Running this Project Locally
 
