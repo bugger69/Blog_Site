@@ -1,4 +1,4 @@
-# Blog Rendering using React
+# My Personal Portfolio
 
 A react front end UI and a node server which renders a blog page. The blog page data is fetched from a node backend created in node.js.
 
