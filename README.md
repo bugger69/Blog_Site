@@ -29,7 +29,8 @@ open a split terminal
     
 change the directory to client in one and server in another
 
-    run command the following to install all dependencies in both terminals:
+run command the following to install all dependencies in both terminals:
+
 ```bash
 npm i
 ```
