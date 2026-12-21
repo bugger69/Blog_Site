@@ -1,5 +1,7 @@
 # My Personal Portfolio
 
+So, I'm keeping the original readme from back when I made this, but I'm going to modify this into my personal portfolio and my personal blog all in one.
+
 A react front end UI and a node server which renders a blog page. The blog page data is fetched from a node backend created in node.js.
 
 ### Features
