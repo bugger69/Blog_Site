@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from "react";
 import axios from "axios";
-import jwt from "jsonwebtoken";
+import { jwtDecode } from "jwt-decode";
 import { useNavigate } from "react-router-dom";
 import { Card, Button } from "react-bootstrap";
 
@@ -12,7 +12,7 @@ const Dashboard = () => {
   useEffect(() => {
     const token = localStorage.getItem("token");
     if (token) {
-      const user = jwt.decode(token);
+      const user = jwtDecode(token);
       if (!user) {
         localStorage.removeItem("token");
         navigate("/login");
