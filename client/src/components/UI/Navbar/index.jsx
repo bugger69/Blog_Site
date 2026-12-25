@@ -48,8 +48,8 @@ const SiteNavbar = () => {
       <Navbar.Toggle aria-controls="basic-navbar-nav" />
       <Navbar.Collapse id="basic-navbar-nav">
         <Nav className="me-auto d-flex">
-          <Nav.Link href="/blogs">All Blogs</Nav.Link>
-          <Nav.Link href="/blogs/new">Write a Blog</Nav.Link>
+          <Nav.Link href="/blogs">All Entries</Nav.Link>
+          <Nav.Link href="/blogs/new">Write your thoughts</Nav.Link>
           
         </Nav>
         <NavDropdown title={username} id="basic-nav-dropdown" className="mx-2">
