@@ -52,7 +52,7 @@ const SiteNavbar = () => {
           <Nav.Link href="/blogs/new">Write your thoughts</Nav.Link>
           
         </Nav>
-        <NavDropdown title={username} id="basic-nav-dropdown" className="mx-2">
+        <NavDropdown title={username} id="basic-nav-dropdown" className="mx-2" align="end">
             {!token ? (
               <NavDropdown.Item href="/login">Login</NavDropdown.Item>
             ) : (
