@@ -40,7 +40,7 @@ const SiteNavbar = () => {
   return (
     <Navbar bg="light" expand="lg" className="mx-2 mb-2">
       <Navbar.Brand className="ml-2" href="/">
-        My Journal
+        AK
       </Navbar.Brand>
       <Navbar.Toggle aria-controls="basic-navbar-nav" />
       <Navbar.Collapse id="basic-navbar-nav">
