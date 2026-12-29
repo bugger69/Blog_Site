@@ -40,14 +40,13 @@ const SiteNavbar = () => {
   return (
     <Navbar bg="light" expand="lg" className="mx-2 mb-2">
       <Navbar.Brand className="ml-2" href="/">
-        AK
+        Aatreya Kapoor
       </Navbar.Brand>
       <Navbar.Toggle aria-controls="basic-navbar-nav" />
       <Navbar.Collapse id="basic-navbar-nav">
-        <Nav className="me-auto d-flex">
+        <Nav className="ms-auto d-flex">
           <Nav.Link href="/blogs">All Entries</Nav.Link>
-          <Nav.Link href="/blogs/new">Write your thoughts</Nav.Link>
-          
+          <Nav.Link href="/blogs/new">Write your thoughts</Nav.Link>          
         </Nav>
         <NavDropdown title={username} id="basic-nav-dropdown" className="mx-2" align="end">
             {!token ? (
