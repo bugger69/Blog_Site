@@ -100,6 +100,7 @@ router.post("/login", async (req, res) => {
           username: user.username,
           email: req.body.email,
           uid: user._id,
+          role: user.role
         },
         process.env.JWT_SECRET || "secret123",
         { expiresIn: "2h" }
