@@ -5,6 +5,11 @@ const BlogSchema = new mongoose.Schema({
     titleImage: String,
     content: String,
     likes: Number,
+    category: {
+        type: String,
+        enum: ["project", "entry"],
+        default: "entry",
+    },
     author: {
         type: mongoose.Schema.Types.ObjectId,
         ref: 'User'
