@@ -27,14 +27,14 @@ router.post(
   isValidBlog,
   async (req, res) => {
     console.log(req.body);
-    const { title, content } = req.body;
+    const { title, content, category } = req.body;
     if (req.file) {
       const blog = {
         title: title,
         titleImage: req.file.path,
         content: content,
         author: req.user.uid,
-        category,
+        category: category ? category : "entry",
       };
       console.log(blog);
       await Blog.create(blog)
