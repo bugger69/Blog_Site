@@ -26,6 +26,7 @@ const Joi = baseJoi.extend(extension);
 
 module.exports.blogSchema = Joi.object({
   title: Joi.string().required().escapeHTML(),
+  category: Joi.string().valid("project", "entry").optional(),
   titleImage: Joi.string().escapeHTML(),
   content: Joi.string().required().escapeHTML(),
   likes: Joi.number(),
