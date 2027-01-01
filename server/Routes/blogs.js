@@ -34,6 +34,7 @@ router.post(
         titleImage: req.file.path,
         content: content,
         author: req.user.uid,
+        category,
       };
       console.log(blog);
       await Blog.create(blog)
@@ -75,6 +76,7 @@ router.get("/:blogID", async (req, res) => {
       try {
         return res.status(200).json({
           title: blog.title,
+          category: blog.category,
           ImageURL: blog.titleImage,
           content: blog.content,
           likes: blog.likes,
